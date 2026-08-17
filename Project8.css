@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color:black;
+    --text-color:white;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: var(--text-color);
+    background-color: var(--primary-color);
+    height: 80px;
+    border: 2px solid white;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+nav a{
+    text-decoration: none;
+    color: var(--text-color);
+}
+nav a:hover{
+    text-decoration: underline;
+}
+#hero-section{
+    text-align: center;
+    line-height: 2;
+}
+#hero-section h2{
+    font-size: 24px;
+    font-weight: 600;
+}
+#hero-section button{
+    padding: 10px;
+    color: var(--text-color);
+    background-color: rgb(100, 224, 143);
+    border: 1px solid white;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+#hero-section button:hover{
+    cursor: pointer;
+}
+#about-section{
+    text-align: center;
+    line-height: 2;
+}
+#about-section h2{
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+#skills-section{
+    text-align: center;
+    line-height: 2;
+}
+#skills-section h2{
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 10px;
+}
